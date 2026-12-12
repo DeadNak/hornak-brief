@@ -630,7 +630,7 @@ select.code{
 
     <button class="upnext" type="button" id="upnext" hidden></button>
     <script type="application/json" id="upnext-bank">
-    [{"date": "2026-12-07", "what": "Subtraction quiz this week (be ready by Monday)", "unit": "quiz-soustraction-2026-12-04"}]
+    []
     </script>
     <script type="application/json" id="joke-bank">
       [
@@ -717,9 +717,851 @@ select.code{
   </div>
 
   <div class="units">
+  <!-- ===================== UNIT: le son gn, sh, four subtraction strategies, Alberta's six regions ===================== -->
+  <details class="unit" open
+           data-unit="gn-regions-2026-12-11"
+           data-when="Dec 11"
+           data-subject="Le son gn &amp; Alberta&rsquo;s Regions"
+           data-topic="Le son gn &middot; sh words &middot; four ways to subtract &middot; math facts &middot; six natural regions"
+           data-stars="6">
+    <summary>
+      <span class="unit-title">Le son gn &amp; Alberta&rsquo;s Regions</span>
+      <span class="unit-stars"></span>
+      <span class="unit-meta">What Mme Seychelle taught this week &middot; from the December 11 newsletter</span>
+    </summary>
+
+    <div class="unit-body">
+
+      <section>
+        <p class="label">Bonjour Ellie</p>
+        <h2>Montagne, ship and six regions</h2>
+        <p class="lede">This week was the gn sound in French and the sh sound in English. You are also learning Alberta&rsquo;s six natural regions.</p>
+        <p class="rule"><b>gn</b> sounds like the <b>ny</b> in canyon: monta<b>gn</b>e, li<b>gn</b>e, champi<b>gn</b>on.</p>
+      </section>
+
+      <section class="act" data-act="sort">
+        <p class="label">Fran&ccedil;ais &middot; le son gn</p>
+        <h2>gn, n or g?</h2>
+        <p class="hint">Read the clue. Tap the box until it shows the missing letters.</p>
+        <script type="application/json" class="bank">
+{
+  "order": [
+    "",
+    "gn",
+    "n",
+    "g"
+  ],
+  "take": {
+    "gn": 3,
+    "n": 3,
+    "g": 3
+  },
+  "items": {
+    "gn": [
+      "monta___e (mountain)",
+      "li___e (line)",
+      "champi___on (mushroom)",
+      "arai___ée (spider)",
+      "campa___e (countryside)",
+      "cy___e (swan)",
+      "pei___e (comb)",
+      "a___eau (lamb)",
+      "ga___er (to win)",
+      "bai___oire (bathtub)",
+      "Espa___e (Spain)",
+      "si___e (sign)",
+      "mag___ifique (wonderful)",
+      "compa___on (friend)"
+    ],
+    "n": [
+      "___eige (snow)",
+      "lu___e (moon)",
+      "bana___e (banana)",
+      "caba___e (cabin)",
+      "___id (nest)",
+      "ca___ard (duck)",
+      "fe___être (window)",
+      "pa___ier (basket)",
+      "___uage (cloud)",
+      "a___imal (animal)",
+      "pisci___e (pool)",
+      "cuisi___e (kitchen)"
+    ],
+    "g": [
+      "___âteau (cake)",
+      "___are (train station)",
+      "___omme (eraser)",
+      "___arçon (boy)",
+      "___uitare (guitar)",
+      "___ant (glove)",
+      "___orille (gorilla)",
+      "fi___ue (fig)",
+      "___oûter (to taste)",
+      "lé___ume (vegetable)",
+      "ba___ue (ring)",
+      "___renouille (frog)"
+    ]
+  }
+}
+        </script>
+        <div class="sort"></div>
+        <div class="btnrow">
+          <button class="toggle" type="button" data-role="check">Check my answers</button>
+          <button class="toggle ghost" type="button" data-role="shuffle">New examples</button>
+          <button class="toggle ghost" type="button" data-role="peek">Show the answers</button>
+        </div>
+        <p class="score" aria-live="polite" hidden></p>
+      </section>
+
+      <section class="act" data-act="flip">
+        <p class="label">Fran&ccedil;ais &middot; mots en gn</p>
+        <h2>gn words to know</h2>
+        <p class="hint">Say the French word. Flip to check the English.</p>
+        <script type="application/json" class="bank">
+{
+  "take": 8,
+  "cards": [
+    {
+      "front": "la montagne",
+      "back": "the mountain"
+    },
+    {
+      "front": "la ligne",
+      "back": "the line"
+    },
+    {
+      "front": "le champignon",
+      "back": "the mushroom"
+    },
+    {
+      "front": "l'araignée",
+      "back": "the spider"
+    },
+    {
+      "front": "la campagne",
+      "back": "the countryside"
+    },
+    {
+      "front": "le cygne",
+      "back": "the swan"
+    },
+    {
+      "front": "le peigne",
+      "back": "the comb"
+    },
+    {
+      "front": "l'agneau",
+      "back": "the lamb"
+    },
+    {
+      "front": "gagner",
+      "back": "to win"
+    },
+    {
+      "front": "la baignoire",
+      "back": "the bathtub"
+    },
+    {
+      "front": "l'Espagne",
+      "back": "Spain"
+    },
+    {
+      "front": "magnifique",
+      "back": "wonderful"
+    }
+  ]
+}
+        </script>
+        <div class="flips"></div>
+        <div class="btnrow">
+          <button class="toggle ghost" type="button" data-role="shuffle">New cards</button>
+        </div>
+      </section>
+
+      <section class="act" data-act="choice">
+        <p class="label">English &middot; the sh sound</p>
+        <h2>Which word fits?</h2>
+        <p class="hint">Say the sentence. Pick the right spelling.</p>
+        <script type="application/json" class="bank">
+{
+  "take": 5,
+  "questions": [
+    {
+      "ask": "We found a pretty <b>___<\/b> on the beach.",
+      "html": true,
+      "options": [
+        "shell",
+        "chell",
+        "sell"
+      ],
+      "answer": 0,
+      "why": "shell: sh says the sound."
+    },
+    {
+      "ask": "The <b>___<\/b> sailed across the lake.",
+      "html": true,
+      "options": [
+        "ship",
+        "chip",
+        "sip"
+      ],
+      "answer": 0,
+      "why": "ship. A chip is a snack, and a sip is a little drink."
+    },
+    {
+      "ask": "A <b>___<\/b> has sharp teeth and swims in the sea.",
+      "html": true,
+      "options": [
+        "shark",
+        "chark",
+        "sark"
+      ],
+      "answer": 0,
+      "why": "shark starts with sh."
+    },
+    {
+      "ask": "Put on your <b>___<\/b> before you go outside.",
+      "html": true,
+      "options": [
+        "shoes",
+        "choes",
+        "soes"
+      ],
+      "answer": 0,
+      "why": "shoes starts with sh."
+    },
+    {
+      "ask": "Make a <b>___<\/b> and blow out the candles.",
+      "html": true,
+      "options": [
+        "wish",
+        "wich",
+        "wiss"
+      ],
+      "answer": 0,
+      "why": "wish ends with sh."
+    },
+    {
+      "ask": "Please <b>___<\/b> the door quietly.",
+      "html": true,
+      "options": [
+        "shut",
+        "chut",
+        "sut"
+      ],
+      "answer": 0,
+      "why": "shut starts with sh."
+    },
+    {
+      "ask": "We jumped in the puddle with a big <b>___<\/b>.",
+      "html": true,
+      "options": [
+        "splash",
+        "splach",
+        "splas"
+      ],
+      "answer": 0,
+      "why": "splash ends with sh."
+    },
+    {
+      "ask": "Mum put the soup in a <b>___<\/b>.",
+      "html": true,
+      "options": [
+        "dish",
+        "dich",
+        "dis"
+      ],
+      "answer": 0,
+      "why": "dish ends with sh."
+    },
+    {
+      "ask": "The farmer has ten woolly <b>___<\/b>.",
+      "html": true,
+      "options": [
+        "sheep",
+        "cheep",
+        "seep"
+      ],
+      "answer": 0,
+      "why": "sheep. A cheep is a bird sound!"
+    },
+    {
+      "ask": "Brush your teeth with a tooth<b>___<\/b>.",
+      "html": true,
+      "options": [
+        "brush",
+        "bruch",
+        "bruss"
+      ],
+      "answer": 0,
+      "why": "brush ends with sh."
+    },
+    {
+      "ask": "We eat <b>___<\/b> at noon.",
+      "html": true,
+      "options": [
+        "lunch",
+        "lunsh",
+        "luns"
+      ],
+      "answer": 0,
+      "why": "lunch ends with ch, not sh. Listen carefully!"
+    },
+    {
+      "ask": "Pull up a <b>___<\/b> and sit down.",
+      "html": true,
+      "options": [
+        "chair",
+        "shair",
+        "sair"
+      ],
+      "answer": 0,
+      "why": "chair starts with ch."
+    },
+    {
+      "ask": "The sun will <b>___<\/b> on the snow.",
+      "html": true,
+      "options": [
+        "shine",
+        "chine",
+        "sine"
+      ],
+      "answer": 0,
+      "why": "shine starts with sh."
+    }
+  ]
+}
+        </script>
+        <div class="choice"></div>
+        <div class="btnrow">
+          <button class="toggle" type="button" data-role="check">Check my answers</button>
+          <button class="toggle ghost" type="button" data-role="shuffle">New examples</button>
+          <button class="toggle ghost" type="button" data-role="peek">Show the answers</button>
+        </div>
+        <p class="score" aria-live="polite" hidden></p>
+      </section>
+
+      <section class="act" data-act="choice">
+        <p class="label">Maths &middot; four strategies</p>
+        <h2>Name the strategy</h2>
+        <p class="hint">You know four ways to subtract. Which one is each kid using?</p>
+        <script type="application/json" class="bank">
+{
+  "take": 4,
+  "questions": [
+    {
+      "ask": "Lily writes <b>645 &minus; 213<\/b> as (600 &minus; 200) + (40 &minus; 10) + (5 &minus; 3).",
+      "html": true,
+      "options": [
+        "Standard algorithm (columns)",
+        "Base-ten blocks",
+        "Expanded form",
+        "Add to check"
+      ],
+      "answer": 2,
+      "keepOrder": true,
+      "why": "Breaking each number into hundreds, tens and ones is expanded form."
+    },
+    {
+      "ask": "Max stacks <b>532 &minus; 187<\/b> in columns. He borrows from the tens.",
+      "html": true,
+      "options": [
+        "Standard algorithm (columns)",
+        "Base-ten blocks",
+        "Expanded form",
+        "Add to check"
+      ],
+      "answer": 0,
+      "keepOrder": true,
+      "why": "Columns and borrowing is the standard algorithm."
+    },
+    {
+      "ask": "Zoé draws 4 flats, 5 rods and 2 cubes. Then she crosses some out.",
+      "html": true,
+      "options": [
+        "Standard algorithm (columns)",
+        "Base-ten blocks",
+        "Expanded form",
+        "Add to check"
+      ],
+      "answer": 1,
+      "keepOrder": true,
+      "why": "Flats, rods and cubes are base-ten blocks."
+    },
+    {
+      "ask": "Noah got <b>566 &minus; 214 = 352<\/b>. Now he works out 352 + 214.",
+      "html": true,
+      "options": [
+        "Standard algorithm (columns)",
+        "Base-ten blocks",
+        "Expanded form",
+        "Add to check"
+      ],
+      "answer": 3,
+      "keepOrder": true,
+      "why": "Adding the answer back on checks the subtraction."
+    },
+    {
+      "ask": "Ava splits <b>879<\/b> into 800 + 70 + 9 before she subtracts.",
+      "html": true,
+      "options": [
+        "Standard algorithm (columns)",
+        "Base-ten blocks",
+        "Expanded form",
+        "Add to check"
+      ],
+      "answer": 2,
+      "keepOrder": true,
+      "why": "Splitting into place values is expanded form."
+    },
+    {
+      "ask": "Léo lines up the hundreds, tens and ones, and starts with the ones.",
+      "html": true,
+      "options": [
+        "Standard algorithm (columns)",
+        "Base-ten blocks",
+        "Expanded form",
+        "Add to check"
+      ],
+      "answer": 0,
+      "keepOrder": true,
+      "why": "That is the standard algorithm."
+    },
+    {
+      "ask": "Mia draws 3 hundreds squares and 6 ten-sticks, then trades a ten for ten ones.",
+      "html": true,
+      "options": [
+        "Standard algorithm (columns)",
+        "Base-ten blocks",
+        "Expanded form",
+        "Add to check"
+      ],
+      "answer": 1,
+      "keepOrder": true,
+      "why": "Drawing hundreds, tens and ones is base-ten blocks."
+    },
+    {
+      "ask": "Sam says <b>700 &minus; 345 = 355<\/b>, then checks 355 + 345 = 700.",
+      "html": true,
+      "options": [
+        "Standard algorithm (columns)",
+        "Base-ten blocks",
+        "Expanded form",
+        "Add to check"
+      ],
+      "answer": 3,
+      "keepOrder": true,
+      "why": "He used addition to verify."
+    }
+  ]
+}
+        </script>
+        <div class="choice"></div>
+        <div class="btnrow">
+          <button class="toggle" type="button" data-role="check">Check my answers</button>
+          <button class="toggle ghost" type="button" data-role="shuffle">New examples</button>
+          <button class="toggle ghost" type="button" data-role="peek">Show the answers</button>
+        </div>
+        <p class="score" aria-live="polite" hidden></p>
+      </section>
+
+      <section class="act" data-act="choice">
+        <p class="label">Maths &middot; math facts</p>
+        <h2>Quick facts</h2>
+        <p class="hint">Answer fast. Think of the adding fact.</p>
+        <script type="application/json" class="bank">
+{
+  "take": 8,
+  "questions": [
+    {
+      "ask": "<b>14 &minus; 6<\/b>",
+      "html": true,
+      "options": [
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 0,
+      "why": "6 + 8 = 14, so 14 &minus; 6 = 8."
+    },
+    {
+      "ask": "<b>13 &minus; 8<\/b>",
+      "html": true,
+      "options": [
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "why": "8 + 5 = 13, so 13 &minus; 8 = 5."
+    },
+    {
+      "ask": "<b>15 &minus; 7<\/b>",
+      "html": true,
+      "options": [
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 0,
+      "why": "7 + 8 = 15, so 15 &minus; 7 = 8."
+    },
+    {
+      "ask": "<b>12 &minus; 9<\/b>",
+      "html": true,
+      "options": [
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "why": "9 + 3 = 12, so 12 &minus; 9 = 3."
+    },
+    {
+      "ask": "<b>16 &minus; 8<\/b>",
+      "html": true,
+      "options": [
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 0,
+      "why": "8 + 8 = 16, so 16 &minus; 8 = 8."
+    },
+    {
+      "ask": "<b>11 &minus; 4<\/b>",
+      "html": true,
+      "options": [
+        "7",
+        "8",
+        "6"
+      ],
+      "answer": 0,
+      "why": "4 + 7 = 11, so 11 &minus; 4 = 7."
+    },
+    {
+      "ask": "<b>17 &minus; 9<\/b>",
+      "html": true,
+      "options": [
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 0,
+      "why": "9 + 8 = 17, so 17 &minus; 9 = 8."
+    },
+    {
+      "ask": "<b>13 &minus; 5<\/b>",
+      "html": true,
+      "options": [
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 0,
+      "why": "5 + 8 = 13, so 13 &minus; 5 = 8."
+    },
+    {
+      "ask": "<b>15 &minus; 9<\/b>",
+      "html": true,
+      "options": [
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": 0,
+      "why": "9 + 6 = 15, so 15 &minus; 9 = 6."
+    },
+    {
+      "ask": "<b>12 &minus; 7<\/b>",
+      "html": true,
+      "options": [
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "why": "7 + 5 = 12, so 12 &minus; 7 = 5."
+    },
+    {
+      "ask": "<b>18 &minus; 9<\/b>",
+      "html": true,
+      "options": [
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 0,
+      "why": "9 + 9 = 18, so 18 &minus; 9 = 9."
+    },
+    {
+      "ask": "<b>14 &minus; 8<\/b>",
+      "html": true,
+      "options": [
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": 0,
+      "why": "8 + 6 = 14, so 14 &minus; 8 = 6."
+    },
+    {
+      "ask": "<b>11 &minus; 6<\/b>",
+      "html": true,
+      "options": [
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "why": "6 + 5 = 11, so 11 &minus; 6 = 5."
+    },
+    {
+      "ask": "<b>16 &minus; 7<\/b>",
+      "html": true,
+      "options": [
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 0,
+      "why": "7 + 9 = 16, so 16 &minus; 7 = 9."
+    },
+    {
+      "ask": "<b>13 &minus; 7<\/b>",
+      "html": true,
+      "options": [
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": 0,
+      "why": "7 + 6 = 13, so 13 &minus; 7 = 6."
+    },
+    {
+      "ask": "<b>12 &minus; 5<\/b>",
+      "html": true,
+      "options": [
+        "7",
+        "8",
+        "6"
+      ],
+      "answer": 0,
+      "why": "5 + 7 = 12, so 12 &minus; 5 = 7."
+    },
+    {
+      "ask": "<b>15 &minus; 6<\/b>",
+      "html": true,
+      "options": [
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 0,
+      "why": "6 + 9 = 15, so 15 &minus; 6 = 9."
+    },
+    {
+      "ask": "<b>14 &minus; 9<\/b>",
+      "html": true,
+      "options": [
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "why": "9 + 5 = 14, so 14 &minus; 9 = 5."
+    },
+    {
+      "ask": "<b>17 &minus; 8<\/b>",
+      "html": true,
+      "options": [
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 0,
+      "why": "8 + 9 = 17, so 17 &minus; 8 = 9."
+    },
+    {
+      "ask": "<b>11 &minus; 8<\/b>",
+      "html": true,
+      "options": [
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "why": "8 + 3 = 11, so 11 &minus; 8 = 3."
+    }
+  ]
+}
+        </script>
+        <div class="choice"></div>
+        <div class="btnrow">
+          <button class="toggle" type="button" data-role="check">Check my answers</button>
+          <button class="toggle ghost" type="button" data-role="shuffle">New examples</button>
+          <button class="toggle ghost" type="button" data-role="peek">Show the answers</button>
+        </div>
+        <p class="score" aria-live="polite" hidden></p>
+      </section>
+
+      <section class="act" data-act="choice">
+        <p class="label">Social / fran&ccedil;ais</p>
+        <h2>Alberta&rsquo;s six regions</h2>
+        <p class="hint">Picture the map. Which region is it?</p>
+        <script type="application/json" class="bank">
+{
+  "take": 5,
+  "questions": [
+    {
+      "ask": "Which region has the highest peaks, like the ones near Banff?",
+      "options": [
+        "les montagnes Rocheuses (Rocky Mountains)",
+        "les contreforts (Foothills)",
+        "la forêt-parc (Parkland)"
+      ],
+      "answer": 0,
+      "why": "The Rocky Mountains, on the west edge of Alberta."
+    },
+    {
+      "ask": "Which region covers the most land, across the north, with spruce, lakes and muskeg?",
+      "options": [
+        "la forêt boréale (Boreal Forest)",
+        "la forêt-parc (Parkland)",
+        "le Bouclier canadien (Canadian Shield)"
+      ],
+      "answer": 0,
+      "why": "The boreal forest covers more than half of Alberta."
+    },
+    {
+      "ask": "Which region is the smallest, in the far north-east corner, with very old rock?",
+      "options": [
+        "le Bouclier canadien (Canadian Shield)",
+        "la forêt boréale (Boreal Forest)",
+        "les montagnes Rocheuses (Rocky Mountains)"
+      ],
+      "answer": 0,
+      "why": "The Canadian Shield, by Lake Athabasca."
+    },
+    {
+      "ask": "Which region is flat and dry, in the south-east, with farms and ranches?",
+      "options": [
+        "les prairies (Grassland)",
+        "la forêt-parc (Parkland)",
+        "les contreforts (Foothills)"
+      ],
+      "answer": 0,
+      "why": "The grassland: big skies, wheat and cattle."
+    },
+    {
+      "ask": "Which region has rolling hills between the mountains and the plains?",
+      "options": [
+        "les contreforts (Foothills)",
+        "les montagnes Rocheuses (Rocky Mountains)",
+        "les prairies (Grassland)"
+      ],
+      "answer": 0,
+      "why": "The foothills sit at the feet of the mountains."
+    },
+    {
+      "ask": "Which region mixes aspen trees with open grass, around Edmonton?",
+      "options": [
+        "la forêt-parc (Parkland)",
+        "la forêt boréale (Boreal Forest)",
+        "les prairies (Grassland)"
+      ],
+      "answer": 0,
+      "why": "The parkland is a mix of trees and grass."
+    },
+    {
+      "ask": "The hoodoos and dinosaur fossils near Drumheller are in which region?",
+      "options": [
+        "les prairies (Grassland)",
+        "les montagnes Rocheuses (Rocky Mountains)",
+        "la forêt boréale (Boreal Forest)"
+      ],
+      "answer": 0,
+      "why": "The badlands are in the grassland region."
+    },
+    {
+      "ask": "Wood bison and caribou live in the big northern forest. Which region is that?",
+      "options": [
+        "la forêt boréale (Boreal Forest)",
+        "le Bouclier canadien (Canadian Shield)",
+        "les contreforts (Foothills)"
+      ],
+      "answer": 0,
+      "why": "The boreal forest."
+    },
+    {
+      "ask": "Montagne has the gn sound! Which region is named for mountains?",
+      "options": [
+        "les montagnes Rocheuses (Rocky Mountains)",
+        "les contreforts (Foothills)",
+        "le Bouclier canadien (Canadian Shield)"
+      ],
+      "answer": 0,
+      "why": "Les montagnes Rocheuses."
+    },
+    {
+      "ask": "Which region is a little like a staircase from the prairie up to the peaks?",
+      "options": [
+        "les contreforts (Foothills)",
+        "la forêt-parc (Parkland)",
+        "les prairies (Grassland)"
+      ],
+      "answer": 0,
+      "why": "The foothills climb from the plains to the mountains."
+    }
+  ]
+}
+        </script>
+        <div class="choice"></div>
+        <div class="btnrow">
+          <button class="toggle" type="button" data-role="check">Check my answers</button>
+          <button class="toggle ghost" type="button" data-role="shuffle">New examples</button>
+          <button class="toggle ghost" type="button" data-role="peek">Show the answers</button>
+        </div>
+        <p class="score" aria-live="polite" hidden></p>
+      </section>
+
+      <section class="act" data-act="write" data-write="dec11-region" data-sentences="3">
+        <p class="label">&Eacute;criture</p>
+        <h2>Ma r&eacute;gion</h2>
+        <p class="hint">Write three sentences in French about your region for your slides.</p>
+        <div class="chips">
+          <span>se trouve</span><span>dans le nord</span><span>dans le sud</span><span>il y a</span><span>la montagne</span><span>la for&ecirc;t</span><span>le lac</span><span>les animaux</span>
+        </div>
+        <textarea class="scribe" id="write-dec11-region" rows="6"
+          placeholder="Ma r&eacute;gion se trouve dans le nord de l'Alberta."></textarea>
+        <p class="writebar" aria-live="polite"></p>
+      </section>
+
+      <section class="act" data-act="write" data-write="dec11-wonder" data-sentences="3">
+        <p class="label">Science journal</p>
+        <h2>I wonder&hellip;</h2>
+        <p class="hint">Write three &ldquo;I wonder&rdquo; questions about how Earth&rsquo;s land changes.</p>
+        <div class="chips">
+          <span>I wonder why</span><span>I wonder how</span><span>glacier</span><span>erosion</span><span>flood</span><span>volcano</span><span>earthquake</span>
+        </div>
+        <textarea class="scribe" id="write-dec11-wonder" rows="6"
+          placeholder="I wonder how long it takes a river to carve a canyon."></textarea>
+        <p class="writebar" aria-live="polite"></p>
+      </section>
+
+      <section>
+        <div class="tint d">
+          <b>FOR MUM &amp; DAD</b>
+          <p>Mme Seychelle named three gn words (montagne, ligne, champignon) and no sh list. The other words on this sheet are ours, not her list &middot; Her Classroom could not be checked this week &middot; Ellie&rsquo;s subtraction quiz comes home next week.</p>
+        </div>
+      </section>
+
+    </div>
+  </details>
+
 
     <!-- ===================== UNIT: subtraction quiz, Alberta maps, Earth's changing landscape ===================== -->
-  <details class="unit" open
+  <details class="unit"
            data-unit="quiz-soustraction-2026-12-04"
            data-when="Dec 4"
            data-subject="Subtraction Quiz &amp; Alberta"
@@ -4598,29 +5440,29 @@ select.code{
       <section>
         <div class="alert">
           <b>Needs you before next Friday</b>
-          <p>Neither girl&rsquo;s Google Classroom could be checked on Friday 4 December. Both accounts are signed out and Google wants the passwords, which is not something I will do: <b>Ellie</b> at classroom.google.com/u/2 and <b>Addie</b> at classroom.google.com/u/1. Sign both back in on the Chrome window and next Friday&rsquo;s run sweeps them. This week&rsquo;s sheets come from the newsletters only. Addie&rsquo;s December sight-word list is not in her folder yet, so this week&rsquo;s sheet has no sight words.</p>
+          <p>Second week running: neither girl&rsquo;s Google Classroom could be checked on Friday 11 December. Google is asking both accounts to sign in again, which is not something I will do: <b>Ellie</b> at classroom.google.com/u/2 and <b>Addie</b> at classroom.google.com/u/1. Sign both back in on the Chrome window and next Friday&rsquo;s run sweeps them. This week&rsquo;s sheets come from the newsletters only, and neither girl&rsquo;s December pack (sight words, readers, calendar) is in her Dropbox folder yet.</p>
         </div>
       </section>
 
       <section>
-        <p class="label">Next two weeks &middot; as of Friday 4 December</p>
+        <p class="label">Next two weeks &middot; as of Friday 11 December</p>
         <h2>Coming up</h2>
         <div class="cards two">
           <div class="tint a">
             <b>NEEDS DOING</b>
-            <p><b>Mon Dec 7</b> &mdash; Twig&rsquo;s red bag back to Mme Ashley &middot; <b>by Wed Dec 9</b> &mdash; Winter Market &ldquo;treasures&rdquo;, plus gift bags, tissue and tape if we have spare &middot; <b>Wed Dec 9</b> &mdash; a shopping list plus loonies, toonies and small bills for the Winter Market &middot; <b>Sat Dec 12</b> &mdash; Healthy Hunger orders close for the Dec 17 Mucho Burrito lunch &middot; <b>Sun Dec 13</b> &mdash; EvenStart hamper gifts, if we take part &middot; <b>Wed Dec 16</b> &mdash; gift cards for William Reid families to the office, $ value written on each &middot; Mme Ashley&rsquo;s donation list (Nov 27 email) runs to Dec 15; check what we offered, and keep it a surprise &middot; <b>Dec 14&ndash;18</b> &mdash; dress-up outfits, see below &middot; <b>every day</b> &mdash; hats and mittens (Mme Ashley asked again).</p>
+            <p><b>Sat Dec 12</b> &mdash; Healthy Hunger orders close for the Dec 17 Mucho Burrito lunch (no order confirmation in Gmail yet) &middot; <b>Sun Dec 13</b> &mdash; EvenStart hamper gifts, if we take part &middot; <b>Mon Dec 14</b> &mdash; Ellie takes a travel mug for class hot chocolate &middot; <b>Wed Dec 16</b> &mdash; gift cards for William Reid families to the office, $ value written on each &middot; <b>Thu Dec 17</b> &mdash; Ellie takes a board game to share &middot; <b>Dec 17&ndash;18</b> &mdash; Music Talent Show in music class, optional; they can bring an instrument &middot; <b>leaving early for the holidays?</b> tell Mme Ashley and the office &middot; <b>every day</b> &mdash; coat, hat, mittens, boots and snowpants.</p>
           </div>
           <div class="tint b">
             <b>NO SCHOOL</b>
-            <p>None in the next two weeks. <b>Fri Dec 18</b> is the last day; Winter Break runs from Saturday 19 December, back Monday 4 January.</p>
+            <p><b>Fri Dec 18</b> is the last day. Winter Break runs Saturday 19 December to Sunday 3 January; back <b>Monday 4 January</b>. Next day off after that: Fri Jan 29.</p>
           </div>
           <div class="tint c">
             <b>AT SCHOOL</b>
-            <p><b>Dec 7&ndash;18</b> &mdash; Ellie&rsquo;s class &ldquo;10 jours de festivit&eacute;s&rdquo;, light and low-prep; the calendar is attached to the Dec 4 newsletter &middot; <b>week of Dec 7</b> &mdash; Ellie&rsquo;s subtraction quiz, day not given &middot; <b>Wed Dec 9</b> &mdash; Winter Market in the gym &middot; <b>Mon Dec 14</b> holiday character &middot; <b>Tue 15</b> holiday sweater &middot; <b>Wed 16</b> Winter Wonderland: blue, white, silver, snowflakes &middot; <b>Thu 17</b> Deck the Halls, plus Healthy Hunger &middot; <b>Fri 18</b> pyjama day, cookie decorating in Ellie&rsquo;s class &middot; Addie&rsquo;s class &ldquo;travels the world&rdquo; all month; Mme Ashley emails each day&rsquo;s stop.</p>
+            <p><b>Mon Dec 14</b> holiday character; Ellie&rsquo;s class hot chocolate &middot; <b>Tue 15</b> holiday sweater; Ellie&rsquo;s class origami and winter drawing &middot; <b>Wed 16</b> Winter Wonderland: blue, white, silver; Ellie&rsquo;s STEM challenge &middot; <b>Thu 17</b> Deck the Halls, Healthy Hunger, Ellie&rsquo;s board games &middot; <b>Fri 18</b> pyjama day; sugar-cookie bar and a movie in Ellie&rsquo;s class &middot; Ellie&rsquo;s subtraction quiz (written Wed Dec 9) comes home next week &middot; Addie&rsquo;s class finishes the world tour and starts adding to 20.</p>
           </div>
           <div class="tint d">
             <b>FOR US</b>
-            <p><b>Sun Dec 6</b> &mdash; Winter Fantasia, dress rehearsal 9:15am, concert call 2:15pm &middot; <b>Tue Dec 8, 7&ndash;8:30pm</b> &mdash; School Council, online &middot; <b>Wed Dec 9, 6pm</b> &mdash; Winter UAL choir, blue polos &middot; <b>Thu Dec 10, 6&ndash;7pm</b> &mdash; Winter Evening Celebration behind the school: Grade 1 sings <i>Canon de No&euml;l</i> about 6:20, Grade 3 <i>Douze jours de No&euml;l</i> about 6:30; dress warm and festive, bring your own hot chocolate, cancelled at &minus;20 windchill &middot; <b>Dec 14&ndash;16</b> &mdash; Julian away.</p>
+            <p><b>Sun Dec 13</b> &mdash; St Lucia Day; ask Addie what the girls wear on their heads &middot; <b>Dec 14&ndash;16</b> &mdash; Julian away &middot; <b>after the break</b> &mdash; Tue Jan 12 School Council &middot; Healthy Hunger Subway on Thu Jan 28, orders close Sat Jan 23.</p>
           </div>
         </div>
         <p class="rule">All of this is on the Family calendar too. Dance kit, swim and the daily run-around stay in the Evening Brief &mdash; this is the school and deadline view.</p>
@@ -4630,7 +5472,7 @@ select.code{
         <p class="label">From Mme Seychelle</p>
         <h2>What she has asked for</h2>
         <div class="tint d">
-          <p><b>Maths, standing ask:</b> a few minutes of basic math facts at home, five to ten minutes of games, flashcards or quick oral questions. <b>Subtraction quiz next week</b> (no day given): the class used expanded form, checked answers by adding, and found and fixed mistakes. The new sheet drills all three, plus word problems with a full answer sentence.<br><b>English:</b> non-fiction reading &mdash; finding the evidence in the text, text features, and asking her own questions. Reading any non-fiction book together and asking &ldquo;where does it say that?&rdquo; is the same skill.<br><b>Science:</b> the Royal Tyrrell virtual trip: glaciers, erosion, hoodoos, fossils and rock layers.<br><b>Social / fran&ccedil;ais:</b> how Alberta became a province (1905), map legends, symbols, the compass rose.<br><b>Health:</b> each student made a &ldquo;smarts&rdquo; profile of her own strengths.<br><b>Les 10 jours de festivit&eacute;s</b> (Dec 7&ndash;18) are meant to need little or nothing from home.</p>
+          <p><b>Maths, standing ask:</b> five to ten minutes of basic math facts at home &mdash; games, flashcards or quick oral questions. This week the class reviewed four ways to subtract: columns, base-ten blocks, expanded form, and adding to check. The quiz was Wednesday and comes home next week.<br><b>English:</b> the sh sound, plus a science journal: facts in full sentences, labelled drawings and &ldquo;I wonder&rdquo; questions about how Earth&rsquo;s land changes.<br><b>Fran&ccedil;ais / social:</b> the gn sound (montagne, ligne, champignon), and a research project on one of Alberta&rsquo;s six natural regions, written in French and turned into Google Slides. Asking her which region she has, and what she found, is the best help.<br><b>Les 10 jours de festivit&eacute;s</b> run to Dec 18; only the travel mug (Mon) and a board game (Thu) need anything from home.</p>
         </div>
       </section>
 
@@ -6091,6 +6933,7 @@ select.code{
 })();
 
 </script>
+
 
 
 
